@@ -1,3 +1,3 @@
-<h1 align="center">RefunctStudio <img id="logo" src="https://github.com/KidoAT/RefunctStudio/blob/main/770300805189861426-removebg-preview.png" width="20"/></h1>
+<h1 align="center">RefunctStudio <img id="logo" src="https://github.com/KidoAT/RefunctStudio/blob/main/770300805189861426-removebg-preview.png" width="40"/></h1>
 <h3 align="center">Advanced TAS tools for Celeste / Everest</h3>
 A TAS tool where you can paste a TAS String, and turn it into a manual decode frame by frame so you can change inputs in frame, and then have it turn back into a string to be put into the Refunct-TAS
