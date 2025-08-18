@@ -1,11 +1,17 @@
 <h1 align="center">RefunctStudio <img id="logo" src="https://github.com/KidoAT/RefunctStudio/blob/main/770300805189861426-removebg-preview.png" width="30"/></h1>
 <h3 align="center">An Advanced TAS application for Refunct-TAS</h3>
 <h4 align="center"> Made by KidoA (Or Kido, or KidoAT)</h4>
+<h4 align="center"> Made in Python (Tkinter)</h4>
 
-## So what is this?
+## So What is This?
 This is a "TAS Help Application" where you can paste a TAS String into "Enter String Here", and it turns it into a manual decode frame by frame so you can change inputs in said frame, and then have it turn back into a string to be put into the Refunct-TAS.
 
-## Quick Download Tutorial
+## Why am I making it in Python and not any other language?
+I used Python because it is the only coding language I know decently, and I actually learned a lot from this project so far since I somewhat knew how to use Tkinter, but not much! I've done so much research on how to do things in Tkinter and i've finally made something to make the people proud! :)
+
+Sure I cannot do some things like other languages can do (like more efficiency in speed, but this application is actually really fast considering how weirdly I made it), but atleast it works, and it works well.
+
+## Quick Download Tutorial (Video/Text, Video Unavailable ATM)
 - To Download Refunct, go to [This Site Here](https://store.steampowered.com/app/406150/Refunct/) or search it up on Steam.
 - Once you've downloaded Refunct, go to the [SRC](https://www.speedrun.com/refunct) Page, or click [This](https://www.speedrun.com/refunct/resources/crzq0).
 - If you need help with downloading it, you can go to the Speedrunning Discord [Here](https://www.discord.gg/Refunct)
@@ -14,9 +20,8 @@ This is a "TAS Help Application" where you can paste a TAS String into "Enter St
 ## How to use RefunctStudio <img id="logo" src="https://github.com/KidoAT/RefunctStudio/blob/main/770300805189861426-removebg-preview.png" width="18"/>
 In the actual application, there will be a bunch of buttons that can guide you through your way, but I will just give you the gist of what happens:
 
-**You can Skip this part, since this part is very confusing, but once you get used to TASing, you will know what they mean. In the actual Refunct-TAS, they make these combinations for you, so you don't have to write any of these letters.**
+**(You can click this link to see a document of all of the combinations that the Refunct-TAS will make. This part is very confusing, but once you get used to TASing, you will know what they mean.)**
 
-**You can click this link to see a document of all of the combinations that the Refunct-TAS will make. This part is very confusing, but once you get used to TASing, you will know what they mean.**
 [Click Here](https://docs.google.com/document/d/1KPW9ft40vaivd54qLMBPgFBehjN0acvuwqjgZ6VvfIM/edit?usp=sharing)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -45,6 +50,8 @@ In the actual application, there will be a bunch of buttons that can guide you t
 
 ## Updates
 Of course in this next year, there will be major updates. like, **MAJOR UPDATES** i tell you. I hope that everyone will stick along the journey and help out with providing feedback and such!
+
+I will be keeping every update version's code, so if anyone wants to have an old update or something i will make it an application! (Of course it might be on github too, but yk)
 
 ## Providing Feedback
 
