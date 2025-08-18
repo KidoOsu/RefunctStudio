@@ -1,4 +1,4 @@
-<h1 align="center">RefunctStudio <img id="logo" src="https://github.com/KidoAT/RefunctStudio/blob/main/2025-08-1723-33-39-ezgif.com-gif-maker.gif" width="30"/></h1>
+<h1 align="center">RefunctStudio <img id="logo" src="https://github.com/KidoAT/RefunctStudio/blob/main/770300805189861426-removebg-preview.png" width="30"/></h1>
 <h3 align="center">An Advanced TAS application for Refunct-TAS</h3>
 <h4 align="center"> Made by KidoA (Or Kido, or KidoAT)</h4>
 <h4 align="center"> Made in Python (Tkinter)</h4>
